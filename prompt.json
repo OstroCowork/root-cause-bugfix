@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0",
+  "type": "prompts",
+  "slug": "root-cause-bugfix",
+  "displayName": "Root-Cause Bug Diagnosis & Surgical Fix",
+  "version": "1.0.0",
+  "category": "debugging",
+  "publisherTier": "official_optional",
+  "removable": true,
+  "audience": "system_only",
+  "description": "Traces a bug to its upstream contract/state root cause, applies a minimal fix, and adds a regression test.",
+  "variables": [
+    "symptom"
+  ],
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/root-cause-bugfix#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/root-cause-bugfix/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/root-cause-bugfix.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/root-cause-bugfix"
+  }
+}
